@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivapalm - Exportación de Palmeras</title>
+
+<meta name="description" content="Exportación internacional de palmeras de alta calidad. Vivapalm ofrece palmeras listas para envío en Europa y más.">
+
+<style>
+body { margin:0; font-family: Arial; }
+header { background:#1b5e20; color:white; padding:20px; text-align:center; position:relative;}
+.lang { position:absolute; right:10px; top:10px;}
+.lang button { margin:2px; padding:5px 10px; cursor:pointer; }
+.hero { background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb') center/cover; color:white; padding:100px 20px; text-align:center;}
+section { padding:40px; }
+.catalogo { display:flex; gap:20px; flex-wrap:wrap; }
+.card { border:1px solid #ddd; padding:10px; width:300px; }
+.card img { width:100%; }
+footer { background:#1b5e20; color:white; text-align:center; padding:20px;}
+.whatsapp {
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:20px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="lang">
+<button onclick="setLang('es')">ES</button>
+<button onclick="setLang('en')">EN</button>
+<button onclick="setLang('ro')">RO</button>
+</div>
+<h1>VIVAPALM</h1>
+<p id="subtitle">Exportación de palmeras premium</p>
+</header>
+
+<div class="hero">
+<h2 id="hero">Palmeras de alta calidad para todo el mundo</h2>
+</div>
+
+<section>
+<h2 id="catalogo">Catálogo</h2>
+<div class="catalogo">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1597262975002-c5c3b14bbd62">
+<h3>Phoenix Canariensis</h3>
+<p id="p1">Palmera resistente ideal para jardines y proyectos.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+<h3>Washingtonia</h3>
+<p id="p2">Crecimiento rápido, perfecta para paisajismo.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 id="export">Exportación</h2>
+<p id="exportdesc">Enviamos palmeras a toda Europa con certificados fitosanitarios y logística profesional.</p>
+</section>
+
+<section>
+<h2 id="contacto">Contacto</h2>
+<form>
+<input type="text" placeholder="Nombre" required><br><br>
+<input type="email" placeholder="Email" required><br><br>
+<textarea placeholder="Mensaje"></textarea><br><br>
+<button type="submit">Enviar</button>
+</form>
+</section>
+
+<a class="whatsapp" href="https://wa.me/34600000000">💬</a>
+
+<footer>
+<p>© 2026 Vivapalm</p>
+</footer>
+
+<script>
+const t = {
+es:{
+subtitle:"Exportación de palmeras premium",
+hero:"Palmeras de alta calidad para todo el mundo",
+catalogo:"Catálogo",
+p1:"Palmera resistente ideal para jardines y proyectos.",
+p2:"Crecimiento rápido, perfecta para paisajismo.",
+export:"Exportación",
+exportdesc:"Enviamos palmeras a toda Europa con certificados fitosanitarios y logística profesional.",
+contacto:"Contacto"
+},
+en:{
+subtitle:"Premium palm tree export",
+hero:"High-quality palm trees worldwide",
+catalogo:"Catalog",
+p1:"Resistant palm tree ideal for gardens and projects.",
+p2:"Fast-growing, perfect for landscaping.",
+export:"Export",
+exportdesc:"We ship palm trees across Europe with full certification.",
+contacto:"Contact"
+},
+ro:{
+subtitle:"Export palmieri premium",
+hero:"Palmieri de înaltă calitate în toată lumea",
+catalogo:"Catalog",
+p1:"Palmier rezistent ideal pentru grădini.",
+p2:"Creștere rapidă, perfect pentru peisagistică.",
+export:"Export",
+exportdesc:"Livrăm palmieri în Europa cu certificare completă.",
+contacto:"Contact"
+}
+};
+
+function setLang(lang){
+for(let key in t[lang]){
+if(document.getElementById(key)){
+document.getElementById(key).innerText = t[lang][key];
+}
+}
+}
+</script>
+
+</body>
+</html>
